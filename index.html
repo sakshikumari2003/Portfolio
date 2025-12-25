@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakshi Kumari - Portfolio</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Links to your CSS file -->
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- For icons -->
+    
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <h1>Sakshi Kumari</h1>
+        <p>Software Engineer</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Motivated and detail-oriented B.Tech student with a passion for software development, seeking a Software Engineer position to leverage skills in HTML, CSS, JavaScript, Java, UI/UX design with Figma, and strong communication abilities to contribute to innovative projects and drive technological solutions.</p>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="education-item">
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p>LNCT Group of Colleges, [City, State]</p>
+            <p>Expected Graduation: 2026 | CGPA: 6.87</p>
+        </div>
+        <div class="education-item">
+            <h3>12th Grade (Higher Secondary Certificate)</h3>
+            <p>Jawahar Navodaya Vidyalaya, [School Location]</p>
+            <p>Percentage: 87% | Year: 2021</p>
+        </div>
+        <div class="education-item">
+            <h3>10th Grade (Secondary School Certificate)</h3>
+            <p>Jawahar Navodaya Vidyalaya, [School Location]</p>
+            <p>Percentage: 85% | Year: 2019</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li><strong>Programming Languages:</strong> HTML, CSS, JavaScript, Java</li>
+            <li><strong>Tools & Technologies:</strong> Figma (UI/UX Design), MS Office Suite</li>
+            <li><strong>Soft Skills:</strong> Excellent Communication, Team Collaboration, Problem-Solving</li>
+            <li><strong>Other:</strong> Responsive Web Design, Version Control (Git), Basic Database Management, API Integration</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <h3>Food Donation App</h3>
+            <p>Developed a web-based food donation application using HTML, CSS, and JavaScript to connect donors with recipients, promoting food waste reduction. Integrated APIs for location services and real-time data updates, ensuring seamless user experience. Implemented responsive design for accessibility across devices.</p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript, APIs</p>
+            <a href="https://sakshikumari2003.github.io/food-donation-app/" target="_blank">View Project</a>
+        </div>
+        <div class="project">
+            <h3>Virtual Assistant</h3>
+            <p>Built a virtual assistant web application using HTML, CSS, and JavaScript, capable of handling user queries through voice and text input. Integrated external APIs for natural language processing and response generation. Focused on user-friendly interface and efficient data handling.</p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript, APIs</p>
+            <a href="https://sakshikumari2003.github.io/albert/" target="_blank">View Project</a>
+        </div>
+        <div class="project">
+            <h3>Responsive Portfolio Website</h3>
+            <p>Developed a personal portfolio website using HTML, CSS, and JavaScript to showcase projects and skills. Implemented responsive design for mobile and desktop compatibility.</p>
+            <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications">
+        <h2>Certifications & Extracurriculars</h2>
+        <ul>
+            <li>Completed online courses in UI/UX (Udemy equivalents)</li>
+            <li>Proficient in English and Hindi; strong public speaking skills from school debates</li>
+        </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:sakshiikumarii111@gmail.com">sakshiikumarii111@gmail.com</a></p>
+        <p>Phone: 7859023201</p>
+        <p>Location: Gaya, Bihar</p>
+        <p>GitHub: <a href="https://github.com/sakshikumari2003" target="_blank">sakshikumari2003</a></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Sakshi Kumari. All rights reserved.</p>
+    </footer>
+
+    <script>
+        
+document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault(); 
+        const targetId = this.getAttribute('href').substring(1); 
+        const targetSection = document.getElementById(targetId);
+        if (targetSection) {
+            targetSection.scrollIntoView({ behavior: 'smooth' }); 
+        }
+    });
+});
+    </script> 
+</body>
+</html>
